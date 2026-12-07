@@ -28,3 +28,6 @@ TPA6132A2RTE
 PCM5102A
 TLV75733PDBV
 ### check kicad schematic for specific capacitors 
+
+# instructions 
+print instructions will be in print.md
