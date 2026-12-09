@@ -1,5 +1,6 @@
 # your-phones
 my own opensource headphones that you can replaces stuff and have soooo much custimization ( oh my gosh i cant slpell)  without needing a screwdriver. lol 
+code was originaly human made by me but was ment for arduino ide but i needed to have it in espidf so i had claude adapt it
 
 
 ## STL/STEP?
