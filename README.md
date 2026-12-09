@@ -3,7 +3,9 @@ my own opensource headphones that you can replaces stuff and have soooo much cus
 ## Libraries Needed
 ESP32-A2DP [https://github.com/pschatzmann/ESP32-A2DP]
 
-
+##STL/STEP?
+https://cad.onshape.com/documents/e8087e659110fb6756424618/w/efb5fcf618ab5963a266bb84/e/60e5b9dc347fbb2d825a8a4e?renderMode=0&uiState=6b18ddb3acb8cc518674c4bf
+I'll add pcb soon
 ## parts list so far
 esp32 s31 (better bluetooth stuff)
 dac (forgot the model ill update soon)
